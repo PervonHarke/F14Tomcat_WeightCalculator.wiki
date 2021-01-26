@@ -1,5 +1,6 @@
 # F-14 Weight Calculator
-Is a small program I am writing to practice coding. And I am making this in Delphi 10.3 Community Edition. Expect badly written code.  
+Is a small program I am writing to practice coding. And I am making this in Delphi 10.3 Community Edition. 
+Expect badly written code.  
                                                                                                             All the code that isn't automatically generated and written by me is in the 
  `mF14weightcalculator.pas ` file.
 
